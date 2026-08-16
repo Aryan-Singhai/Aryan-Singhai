@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Aryan Singhai 👋
 
-<!--
-**Aryan-Singhai/Aryan-Singhai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Business & Data Analytics
 
-Here are some ideas to get you started:
+I am building practical analytics projects focused on
+turning data into actionable business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+
+Excel | SQL | Power BI
+
+### 📊 Projects
+
+Retail Sales Performance Dashboard
+Excel-based sales analysis and dashboard.
+
+### 🎯 Currently Learning
+
+SQL | Power BI | Business Analytics
+
+### 🔗 Connect With Me
+
+LinkedIn | Portfolio
