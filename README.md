@@ -2,79 +2,68 @@
 
 ### Business & Data Analytics
 
-Mechanical Engineering graduate transitioning into Business & Data Analytics with a passion for transforming data into actionable business insights.
+Engineering professional transitioning into Business & Data Analytics, with a focus on turning data into actionable business insights through Excel, SQL and Power BI.
 
-Currently building hands-on analytics projects using Excel, SQL, and Power BI while strengthening my problem-solving and data visualization skills.
+I build practical analytics projects around real business questions — from performance reporting and dashboarding to SQL-based business analysis.
 
----
-
-## 🚀 About Me
-
-* 📊 Aspiring Business Analyst / Data Analyst
-* 🎓 Mechanical Engineering Graduate
-* 📍 Gurugram, India
-* 🌱 Currently Learning: SQL, Power BI, Business Analytics
-* 🎯 Goal: Build data-driven solutions that support business decision-making
+**🌐 Portfolio:** [aryan-singhai.github.io](https://aryan-singhai.github.io/)
 
 ---
 
-## 🛠️ Skills
+## 🎯 Career Focus
 
-### Analytics & Visualization
+- Business Analyst
+- Data Analyst
+- Business Intelligence / Reporting
+- Data-driven decision making
 
-* Microsoft Excel
-* SQL
-* Power BI
-* Data Cleaning
-* Data Visualization
-* Dashboard Development
-* KPI Analysis
-* Business Analysis
+## 🛠️ Analytics Toolkit
+
+- **Excel:** PivotTables, PivotCharts, KPI reporting, dashboarding
+- **SQL:** SQL Server, joins, CTEs, window functions, aggregations, analytical queries
+- **Power BI:** Data visualization, dashboard development and business reporting
+- **Analytics:** Data cleaning, trend analysis, KPI analysis, business insights
 
 ---
 
 ## 📂 Featured Projects
 
-### 📊 Retail Sales Performance Dashboard
+### 01 · Retail Sales Performance Dashboard
+**Microsoft Excel** — 9,801 sales records
 
-Excel-based sales analytics project developed using PivotTables, PivotCharts, KPI tracking, and interactive dashboarding techniques.
+Interactive sales dashboard analyzing regional, category, customer segment and time-based performance.
 
-Key analysis areas:
+→ [View repository](https://github.com/Aryan-Singhai/retail-sales-performance-dashboard) · [View portfolio](https://aryan-singhai.github.io/retail-sales-dashboard.html)
 
-* Regional Sales Performance
-* Category Analysis
-* Customer Segment Analysis
-* Monthly & Yearly Trends
-* KPI Reporting
-* Business Insights Generation
+### 02 · Olist E-Commerce Business Analysis
+**SQL / Microsoft SQL Server** — 99K+ orders
 
-🔗 Repository:
-https://github.com/Aryan-Singhai/retail-sales-performance-dashboard
+Business-focused SQL analysis covering revenue growth, customer retention, category performance, seller contribution, payments, delivery and customer satisfaction.
 
----
+→ [View repository](https://github.com/Aryan-Singhai/olist-ecommerce-sql-analysis) · [View portfolio](https://aryan-singhai.github.io/olist-ecommerce-analysis.html)
 
-## 🎯 Current Learning Roadmap
+### 03 · Power BI Analytics Project
+**Coming soon**
 
-* Advanced SQL
-* Power BI Dashboard Development
-* Data Storytelling
-* Business Analytics
-* Portfolio Development
+### 04 · End-to-End Analytics Project
+**Excel + SQL + Power BI · Coming soon**
 
 ---
 
-## 📫 Connect With Me
+## 📈 Analytics Journey
 
-### LinkedIn
+**Excel → SQL → Power BI → End-to-End Analytics**
 
-https://www.linkedin.com/in/aryan-singhai
-
-### GitHub
-
-https://github.com/Aryan-Singhai
+The portfolio is being built as a progression from spreadsheet-based analysis to SQL-driven business analysis, interactive BI and integrated analytics workflows.
 
 ---
 
-### Thank you for visiting my profile!
+## 🔗 Connect
 
-I am continuously building practical analytics projects and sharing my learning journey through data-driven solutions.
+- **Portfolio:** [aryan-singhai.github.io](https://aryan-singhai.github.io/)
+- **LinkedIn:** [linkedin.com/in/aryan-singhai](https://www.linkedin.com/in/aryan-singhai/)
+- **GitHub:** [github.com/Aryan-Singhai](https://github.com/Aryan-Singhai)
+
+---
+
+> Building practical analytics projects, strengthening technical skills, and learning to communicate data as business decisions.
